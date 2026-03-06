@@ -1,0 +1,130 @@
+.main {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+}
+
+.main > .video-inspection-panel {
+  flex: 0 0 45%;
+}
+
+.right-column {
+  flex: 0 0 55%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid var(--border-light);
+  background: #fafafa;
+  padding: 1.5rem;
+}
+
+.queue-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  flex-shrink: 0;
+}
+
+.queue-label {
+  font-size: 0.875rem;
+  color: var(--text-dark);
+}
+
+.queue-time {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  background: #e8e8e8;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+}
+
+.queue-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-left: auto;
+}
+
+.queue-switch {
+  display: flex;
+  gap: 0;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+}
+
+.queue-switch-option {
+  padding: 0.4rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: none;
+  background: white;
+  color: var(--text-dark);
+}
+
+.queue-switch-option + .queue-switch-option {
+  border-left: 1px solid var(--border-light);
+}
+
+.queue-switch-option:hover {
+  background: #f5f5f5;
+}
+
+.queue-switch-active {
+  background: var(--primary-green);
+  color: white;
+}
+
+.queue-switch-active:hover {
+  background: #153d24;
+}
+
+.shortcuts-btn {
+  padding: 0.4rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: 1px solid var(--primary-green);
+  border-radius: 8px;
+  background: white;
+  color: var(--primary-green);
+}
+
+.shortcuts-btn:hover {
+  background: rgba(26, 77, 46, 0.08);
+}
+
+.panels-wrap {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+.panels-wrap .item-panel {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-light);
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.toast {
+  position: fixed;
+  bottom: 5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--primary-green);
+  color: white;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 150;
+}

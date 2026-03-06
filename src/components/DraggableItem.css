@@ -1,0 +1,21 @@
+.draggable-item {
+  min-height: 0;
+}
+
+.draggable-item-dragging {
+  opacity: 0.5;
+}
+
+.draggable-item-over {
+  outline: 2px solid var(--primary-green);
+  outline-offset: 2px;
+  border-radius: 10px;
+}
+
+.drag-handle {
+  cursor: grab;
+}
+
+.drag-handle:active {
+  cursor: grabbing;
+}
